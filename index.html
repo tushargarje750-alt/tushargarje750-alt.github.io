@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tushar Garje Portfolio</title>
-<meta name="description" content="Tushar Garje: data engineer and ML engineer. Lakehouse pipelines, computer vision research, and full-stack AI apps.">
+<meta name="description" content="Tushar Garje: data engineer (Python, SQL, Databricks, Snowflake, AWS) with machine learning and computer vision experience. MS Computer Science, Stevens, May 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -289,6 +289,35 @@ footer{text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--mu
   .big .ch.rb{animation:none}
   .card,.skill,.pic,.btn{transition:none}
 }
+
+/* ---------- v13: resume button, role line, 2-up cards, More on GitHub ---------- */
+.res-btn{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 13px;margin-right:6px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-family:var(--mono);font-size:12.5px;font-weight:600;text-decoration:none;white-space:nowrap;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .2s}
+.res-btn svg{width:15px;height:15px;flex:none}
+.res-btn:hover,.res-btn:focus-visible{transform:translate(-2px,-2px);box-shadow:2px 2px 0 0 var(--accent)}
+.intro .role{display:flex;flex-direction:column;gap:4px;margin:-6px 0 18px;max-width:none;line-height:1.25}
+.intro .role b{font-size:clamp(22px,2.6vw,27px);font-weight:800;letter-spacing:-.01em;color:var(--accent)}
+.intro .role span{font-family:var(--mono);font-size:14px;color:var(--muted)}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.more{margin-top:clamp(44px,6vw,68px)}
+.more-head{margin:0 0 16px}
+.minis{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px}
+.mini{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:18px 18px 16px;transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .2s}
+.mini:hover{transform:translate(-3px,-3px);box-shadow:3px 3px 0 0 var(--accent);border-color:var(--accent)}
+.mini h4{font-size:18px;font-weight:800;letter-spacing:-.01em;margin:0 0 8px}
+.mini p{font-size:14.5px;line-height:1.6;color:var(--muted);margin:0}
+.mini .chips{margin-top:12px}
+.mini .links{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:auto;padding-top:14px}
+.mini .links a{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--accent);text-decoration:none}
+.mini .links a:hover{text-decoration:underline;text-underline-offset:3px}
+.mini.flash{border-radius:12px}
+@media (max-width:760px){ .cards{grid-template-columns:1fr} }
+@media (max-width:640px){ .res-btn{height:34px;padding:0 11px;margin-right:2px} .intro .role{margin-top:-4px} }
+@media (min-width:641px) and (max-width:840px){ .top .wrap{flex-wrap:wrap;row-gap:8px} .pill{order:3;width:100%;justify-content:space-between;padding:3px 6px} }
+@media (max-width:370px){ .pill a{padding:6px 5px;font-size:12px} .pill a.on::after{left:5px;right:5px} }
+@media (max-width:330px){ .pill a{padding:6px 4px;font-size:11.5px} .pill a.on::after{left:4px;right:4px} }
+@media (max-width:420px){ .badge{font-size:10px;padding:3px 6px;left:8px;top:8px} }
+@media (max-width:360px){ .res-btn span{display:none} .res-btn{width:38px;padding:0;justify-content:center;margin-right:0} }
+@media (prefers-reduced-motion: reduce){ .mini,.res-btn{transition:none} }
 </style>
 </head>
 <body>
@@ -305,6 +334,7 @@ footer{text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--mu
       <a href="#contact" data-spy="contact">Contact</a>
     </nav>
     <div class="icons">
+      <a class="res-btn" href="Tushar_Garje_Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume (PDF), opens in a new tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6"/><path d="m9 14 3 3 3-3"/></svg><span>Resume</span></a>
       <a class="icon-btn" href="https://www.linkedin.com/in/tushar-garje-033b88216" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
       <a class="icon-btn" href="https://github.com/tushargarje750-alt" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
       <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch light or dark theme">
@@ -322,8 +352,9 @@ footer{text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--mu
       <div class="hero">
         <div class="intro">
           <h1>Hi there 👋, Tushar here!</h1>
-          <p>I'm a data and ML engineer finishing my MS in Computer Science at <a href="https://www.stevens.edu" target="_blank" rel="noopener noreferrer">Stevens Institute of Technology</a> (May 2027). Before that I spent a year as a <a href="#exp-enoxit">Data Engineer at EnoxIT</a>, building the data layer of an ERP platform for small-business clients, and I published <a href="#research">two peer-reviewed papers</a> on finding trees in drone imagery.</p>
-          <p>Right now I build data pipelines on Databricks, Snowflake and serverless AWS, computer vision apps and full-stack AI tools, each with a live demo where I can. All of it is on <a href="https://github.com/tushargarje750-alt" target="_blank" rel="noopener noreferrer">GitHub</a>. I'm looking for data, ML and software roles for Summer 2027 and full time from May 2027.</p>
+          <p class="role"><b>Data Engineer</b><span>also machine learning &amp; computer vision</span></p>
+          <p>I'm finishing my MS in Computer Science at <a href="https://www.stevens.edu" target="_blank" rel="noopener noreferrer">Stevens Institute of Technology</a> (May 2027). Before that I spent a year as a <a href="#exp-enoxit">Data Engineer at EnoxIT</a>, building the data layer of an ERP platform for small-business clients, and I published <a href="#research">two peer-reviewed papers</a> on finding trees in drone imagery.</p>
+          <p>Right now I build data pipelines on Databricks, Snowflake and serverless AWS, plus machine learning and computer vision apps, each with a demo where I can. All of it is on <a href="https://github.com/tushargarje750-alt" target="_blank" rel="noopener noreferrer">GitHub</a>. I'm looking for full-time data engineering roles from May 2027, and I'm open to ML and computer vision roles too.</p>
           <div class="btns">
             <a class="btn" href="#projects">See my projects</a>
             <a class="btn" href="#contact">Get in touch</a>
@@ -351,43 +382,25 @@ footer{text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--mu
             <a class="sk" href="#p-citibike" data-targets="p-citibike" title="Used in: Citi Bike Lakehouse">Airflow</a>
             <a class="sk" href="#p-citibike" data-targets="p-citibike" title="Used in: Citi Bike Lakehouse">Docker</a>
             <a class="sk" href="#p-gitpulse" data-targets="p-gitpulse" title="Used in: GitPulse">AWS</a>
-            <a class="sk" href="#p-gitpulse" data-targets="p-gitpulse" title="Used in: GitPulse">Athena</a>
-            <a class="sk" href="#p-gitpulse" data-targets="p-gitpulse" title="Used in: GitPulse">DuckDB</a>
             <a class="sk" href="#p-gitpulse" data-targets="p-gitpulse p-citibike" title="Used in: GitPulse, Citi Bike Lakehouse">Terraform</a>
             <a class="sk" href="#p-citibike" data-targets="p-citibike p-gitpulse p-scoresheet p-btreky p-uav" title="Used in: Citi Bike Lakehouse, GitPulse, ScoreSheet ML, BTreky, Urban Forest GIS">GitHub Actions</a>
             <a class="sk" href="#p-mindmotion" data-targets="p-mindmotion p-scoresheet p-cinematch" title="Used in: MindMotion, ScoreSheet ML, CineMatch AI">scikit-learn</a>
             <a class="sk" href="#p-scoresheet" data-targets="p-scoresheet p-cinematch" title="Used in: ScoreSheet ML, CineMatch AI">pandas</a>
-            <a class="sk" href="#p-mindmotion" data-targets="p-mindmotion" title="Used in: MindMotion">MediaPipe</a>
             <a class="sk" href="#exp-inficorridor" data-targets="exp-inficorridor p-uav" title="Used in: InfiCorridor (work), Urban Forest GIS">PyTorch</a>
             <a class="sk" href="#exp-inficorridor" data-targets="exp-inficorridor p-uav" title="Used in: InfiCorridor (work), Urban Forest GIS">YOLOv8</a>
             <a class="sk" href="#exp-inficorridor" data-targets="exp-inficorridor p-uav p-mindmotion" title="Used in: InfiCorridor (work), Urban Forest GIS, MindMotion">OpenCV</a>
-            <a class="sk" href="#p-uav" data-targets="p-uav exp-inficorridor" title="Used in: Urban Forest GIS, InfiCorridor (work)">PostGIS</a>
-            <a class="sk" href="#p-uav" data-targets="p-uav exp-inficorridor" title="Used in: Urban Forest GIS, InfiCorridor (work)">GeoServer</a>
-            <a class="sk" href="#p-agri" data-targets="p-agri" title="Used in: AgriIrrigation">Keras</a>
-            <a class="sk" href="#p-btreky" data-targets="p-btreky p-scoresheet p-agri" title="Used in: BTreky, ScoreSheet ML, AgriIrrigation">LLM APIs</a>
-            <a class="sk" href="#p-scoresheet" data-targets="p-scoresheet p-citibike" title="Used in: ScoreSheet ML, Citi Bike Lakehouse">FastAPI</a>
-            <a class="sk" href="#p-btreky" data-targets="p-btreky p-scoresheet p-agri p-uav" title="Used in: BTreky, ScoreSheet ML, AgriIrrigation, Urban Forest GIS">React</a>
-            <a class="sk" href="#p-scoresheet" data-targets="p-scoresheet" title="Used in: ScoreSheet ML">Next.js</a>
-            <a class="sk" href="#p-scoresheet" data-targets="p-scoresheet p-agri" title="Used in: ScoreSheet ML, AgriIrrigation">TypeScript</a>
-            <a class="sk" href="#p-btreky" data-targets="p-btreky" title="Used in: BTreky">Node.js</a>
-            <a class="sk" href="#p-agri" data-targets="p-agri p-uav" title="Used in: AgriIrrigation, Urban Forest GIS">Flask</a>
-            <a class="sk" href="#p-btreky" data-targets="p-btreky" title="Used in: BTreky">MongoDB</a>
-            <a class="sk" href="#p-agri" data-targets="p-agri" title="Used in: AgriIrrigation">Firebase</a>
-            <a class="sk" href="#p-cinematch" data-targets="p-cinematch" title="Used in: CineMatch AI">Streamlit</a>
-            <a class="sk" href="#p-agri" data-targets="p-agri" title="Used in: AgriIrrigation">ESP32</a>
-            <a class="sk" href="#exp-stevens" data-targets="exp-stevens" title="Used in: Stevens Registrar (work)">Workday</a>
             </nav>
           </div>
         </div>
       <div class="recent">
         <div class="recent-head"><h2>Recent work</h2><a href="#projects">All projects »</a></div>
         <div class="rows">
-          <a class="row" href="#p-citibike"><span class="d mono">Dec 2026</span><span class="t">Citi Bike v2: Snowflake, Airflow and a metrics API</span><span class="tags"><span>Data engineering</span><span>Live demo</span></span></a>
-          <a class="row" href="#p-mindmotion"><span class="d mono">Dec 2026</span><span class="t">MindMotion: hands-free cursor control</span><span class="tags"><span>Computer vision</span><span>Live demo</span></span></a>
-          <a class="row" href="#p-scoresheet"><span class="d mono">Dec 2026</span><span class="t">ScoreSheet ML: compare ML models on any CSV</span><span class="tags"><span>Machine learning</span><span>Live demo</span></span></a>
-          <a class="row" href="#p-gitpulse"><span class="d mono">Nov 2026</span><span class="t">GitPulse: serverless GitHub analytics on AWS</span><span class="tags"><span>AWS</span><span>Live demo</span></span></a>
-          <a class="row" href="#p-uav"><span class="d mono">Nov 2026</span><span class="t">Urban Forest GIS: tree detection from drone imagery</span><span class="tags"><span>Computer vision</span><span>Live demo</span></span></a>
-          <a class="row" href="#p-btreky"><span class="d mono">Nov 2026</span><span class="t">BTreky: AI trek booking platform</span><span class="tags"><span>Full-stack</span><span>Live demo</span></span></a>
+          <a class="row" href="#p-citibike"><span class="d mono">Dec 2026</span><span class="t">Citi Bike v2: Snowflake, Airflow and a metrics API</span><span class="tags"><span>Data engineering</span><span>Demo</span></span></a>
+          <a class="row" href="#p-mindmotion"><span class="d mono">Dec 2026</span><span class="t">MindMotion: hands-free cursor control</span><span class="tags"><span>Computer vision</span><span>Demo</span></span></a>
+          <a class="row" href="#p-scoresheet"><span class="d mono">Dec 2026</span><span class="t">ScoreSheet ML: compare ML models on any CSV</span><span class="tags"><span>Machine learning</span><span>Demo</span></span></a>
+          <a class="row" href="#p-gitpulse"><span class="d mono">Nov 2026</span><span class="t">GitPulse: serverless GitHub analytics on AWS</span><span class="tags"><span>AWS</span><span>Demo</span></span></a>
+          <a class="row" href="#p-uav"><span class="d mono">Nov 2026</span><span class="t">Urban Forest GIS: tree detection from drone imagery</span><span class="tags"><span>Computer vision</span><span>Demo</span></span></a>
+          <a class="row" href="#p-btreky"><span class="d mono">Nov 2026</span><span class="t">BTreky: AI trek booking platform</span><span class="tags"><span>Full-stack</span><span>Demo</span></span></a>
         </div>
       </div>
 
@@ -462,14 +475,14 @@ footer{text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--mu
               <line x1="200" y1="160" x2="296" y2="160" stroke="#555" stroke-width="1"/>
               <text x="30" y="184" font-family="JetBrains Mono, monospace" font-size="11" fill="#9AA0A6">databricks · snowflake · airflow · dbt</text>
             </svg>
-            <a class="badge" href="https://tushargarje750-alt.github.io/citibike-jc-lakehouse/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+            <a class="badge" href="https://tushargarje750-alt.github.io/citibike-jc-lakehouse/" target="_blank" rel="noopener noreferrer">Demo (saved run) ↗</a>
             <a class="gh" href="https://github.com/tushargarje750-alt/citibike-jc-lakehouse" aria-label="Citi Bike pipeline code on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="#gh-mark"/></svg></a>
           </div>
           <h3>Citi Bike Lakehouse Pipeline</h3>
           <p>An end-to-end pipeline for Jersey City and Hoboken bike trips: 134 monthly files plus daily weather, moved through bronze, silver and gold Delta tables on Databricks and modelled and tested in dbt. Version 2 runs the same dbt project on Snowflake, orchestrated by Airflow, with monitoring, e-mail alerts and a FastAPI metrics API.</p>
           <div class="result">7.1M rows landed · 98.8% accepted, 67,462 quarantined with a reason · the same 13 dbt models pass 87 of 87 checks on both Databricks and Snowflake · API: 0 errors in 1,600 requests</div>
           <ul class="chips"><li>Databricks</li><li>Snowflake</li><li>dbt</li><li>Delta Lake</li><li>PySpark</li><li>Airflow</li><li>FastAPI</li><li>Docker</li><li>Terraform</li></ul>
-          <div class="btns"><a class="btn sm" href="https://tushargarje750-alt.github.io/citibike-jc-lakehouse/" target="_blank" rel="noopener noreferrer">Live demo</a><a class="btn sm" href="https://tushargarje750-alt.github.io/citibike-jc-lakehouse/v2.html" target="_blank" rel="noopener noreferrer">v2: Snowflake</a><a class="btn sm" href="https://tushargarje750-alt.github.io/citibike-jc-lakehouse/dbt-docs/" target="_blank" rel="noopener noreferrer">dbt docs</a><a class="btn sm" href="https://github.com/tushargarje750-alt/citibike-jc-lakehouse" target="_blank" rel="noopener noreferrer">Code</a></div>
+          <div class="btns"><a class="btn sm" href="https://tushargarje750-alt.github.io/citibike-jc-lakehouse/" target="_blank" rel="noopener noreferrer">Demo (saved run)</a><a class="btn sm" href="https://tushargarje750-alt.github.io/citibike-jc-lakehouse/v2.html" target="_blank" rel="noopener noreferrer">v2: Snowflake</a><a class="btn sm" href="https://tushargarje750-alt.github.io/citibike-jc-lakehouse/dbt-docs/" target="_blank" rel="noopener noreferrer">dbt docs</a><a class="btn sm" href="https://github.com/tushargarje750-alt/citibike-jc-lakehouse" target="_blank" rel="noopener noreferrer">Code</a></div>
         </article>
 
         <!-- GitPulse -->
@@ -477,24 +490,24 @@ footer{text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--mu
           <div class="cover">
             <svg viewBox="0 0 320 200" aria-hidden="true">
               <rect width="320" height="200" fill="#131A23"/>
-              <g fill="#2F3B4B"><rect x="24" y="44" width="70" height="6" rx="2"/><rect x="24" y="56" width="58" height="6" rx="2"/><rect x="24" y="68" width="74" height="6" rx="2"/><rect x="24" y="80" width="50" height="6" rx="2"/><rect x="24" y="92" width="66" height="6" rx="2"/><rect x="24" y="104" width="72" height="6" rx="2"/><rect x="24" y="116" width="44" height="6" rx="2"/><rect x="24" y="128" width="62" height="6" rx="2"/><rect x="24" y="140" width="70" height="6" rx="2"/></g>
-              <text x="24" y="34" font-family="JetBrains Mono, monospace" font-size="10" fill="#8A97A8">raw json</text>
+              <g fill="#2F3B4B"><rect x="24" y="52" width="70" height="6" rx="2"/><rect x="24" y="64" width="58" height="6" rx="2"/><rect x="24" y="76" width="74" height="6" rx="2"/><rect x="24" y="88" width="50" height="6" rx="2"/><rect x="24" y="100" width="66" height="6" rx="2"/><rect x="24" y="112" width="72" height="6" rx="2"/><rect x="24" y="124" width="44" height="6" rx="2"/><rect x="24" y="136" width="62" height="6" rx="2"/><rect x="24" y="148" width="70" height="6" rx="2"/></g>
+              <text x="24" y="172" font-family="JetBrains Mono, monospace" font-size="10" fill="#8A97A8">raw json</text>
               <path d="M106 96 H140" stroke="#FF7D47" stroke-width="2"/><path d="M140 90 L150 96 L140 102Z" fill="#FF7D47"/>
               <g><rect x="160" y="56" width="12" height="84" rx="2" fill="#FF7D47"/><rect x="176" y="56" width="12" height="84" rx="2" fill="#E0662F"/><rect x="192" y="56" width="12" height="84" rx="2" fill="#C2531F"/><rect x="208" y="56" width="12" height="84" rx="2" fill="#A54516"/></g>
-              <text x="160" y="46" font-family="JetBrains Mono, monospace" font-size="10" fill="#8A97A8">parquet</text>
+              <text x="160" y="158" font-family="JetBrains Mono, monospace" font-size="10" fill="#8A97A8">parquet</text>
               <path d="M228 96 H252" stroke="#FF7D47" stroke-width="2"/><path d="M252 90 L262 96 L252 102Z" fill="#FF7D47"/>
               <rect x="266" y="80" width="40" height="32" rx="6" fill="#1F2A37" stroke="#4A5869"/>
               <text x="286" y="100" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#E9EEF4">API</text>
-              <text x="24" y="182" font-family="JetBrains Mono, monospace" font-size="10" fill="#8A97A8">lambda · step functions · athena</text>
+              <text x="24" y="191" font-family="JetBrains Mono, monospace" font-size="10" fill="#8A97A8">lambda · step functions · athena</text>
             </svg>
-            <a class="badge" href="https://tushargarje750-alt.github.io/gitpulse/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+            <a class="badge" href="https://tushargarje750-alt.github.io/gitpulse/" target="_blank" rel="noopener noreferrer">Demo (saved run) ↗</a>
             <a class="gh" href="https://github.com/tushargarje750-alt/gitpulse" aria-label="GitPulse code on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="#gh-mark"/></svg></a>
           </div>
           <h3>GitPulse</h3>
           <p>Serverless analytics on AWS for public GitHub activity. Each hourly GH Archive file (about 400,000 events) is downloaded, converted to Parquet, ranked and served through an IAM-authenticated API, all in one Step Functions run.</p>
-          <div class="result">99.04% less data scanned by Athena after moving from JSON to Parquet · median queries 23.6–58.0 s → 0.42–1.13 s · new hour to API in 41 s</div>
+          <div class="result">99.04% less data scanned by Athena on a 10-query benchmark, after moving from JSON to Parquet · median queries 23.6–58.0 s → 0.42–1.13 s · new hour to API in 41 s</div>
           <ul class="chips"><li>Lambda</li><li>Step Functions</li><li>S3</li><li>Athena</li><li>DuckDB</li><li>DynamoDB</li><li>Terraform</li></ul>
-          <div class="btns"><a class="btn sm" href="https://tushargarje750-alt.github.io/gitpulse/" target="_blank" rel="noopener noreferrer">Live demo</a><a class="btn sm" href="https://github.com/tushargarje750-alt/gitpulse" target="_blank" rel="noopener noreferrer">Code</a></div>
+          <div class="btns"><a class="btn sm" href="https://tushargarje750-alt.github.io/gitpulse/" target="_blank" rel="noopener noreferrer">Demo (saved run)</a><a class="btn sm" href="https://github.com/tushargarje750-alt/gitpulse" target="_blank" rel="noopener noreferrer">Code</a></div>
         </article>
 
         <!-- MindMotion -->
@@ -514,7 +527,7 @@ footer{text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--mu
               <path d="M252 46 L252 86 L262 76 L270 94 L277 91 L269 73 L283 73Z" fill="#fff" stroke="#1C1B22" stroke-width="1.5"/>
               <text x="306" y="188" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#9C9AA8">intent: left_click</text>
             </svg>
-            <a class="badge" href="https://tushargarje750-alt.github.io/mindmotion/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+            <a class="badge" href="https://tushargarje750-alt.github.io/mindmotion/" target="_blank" rel="noopener noreferrer">Demo video ↗</a>
             <a class="gh" href="https://github.com/tushargarje750-alt/mindmotion" aria-label="MindMotion code on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="#gh-mark"/></svg></a>
           </div>
           <h3>MindMotion</h3>
@@ -524,22 +537,6 @@ footer{text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--mu
           <div class="btns"><a class="btn sm" href="https://tushargarje750-alt.github.io/mindmotion/" target="_blank" rel="noopener noreferrer">Watch demo</a><a class="btn sm" href="https://github.com/tushargarje750-alt/mindmotion" target="_blank" rel="noopener noreferrer">Code</a></div>
         </article>
 
-        <!-- ScoreSheet ML -->
-        <article class="card rv" id="p-scoresheet">
-          <div class="cover">
-            <svg viewBox="0 0 320 200" aria-hidden="true">
-              <rect width="320" height="200" fill="#15171C"/>
-              <text x="22" y="67" font-family="JetBrains Mono, monospace" font-size="10" fill="#9AA0A6">LR</text><rect x="54" y="56" width="236" height="14" rx="3" fill="#FF7D47"/><text x="22" y="90" font-family="JetBrains Mono, monospace" font-size="10" fill="#9AA0A6">RF</text><rect x="54" y="79" width="228" height="14" rx="3" fill="#3A4150"/><text x="22" y="113" font-family="JetBrains Mono, monospace" font-size="10" fill="#9AA0A6">KNN</text><rect x="54" y="102" width="222" height="14" rx="3" fill="#3A4150"/><text x="22" y="136" font-family="JetBrains Mono, monospace" font-size="10" fill="#9AA0A6">NB</text><rect x="54" y="125" width="210" height="14" rx="3" fill="#3A4150"/><text x="22" y="159" font-family="JetBrains Mono, monospace" font-size="10" fill="#9AA0A6">DT</text><rect x="54" y="148" width="196" height="14" rx="3" fill="#3A4150"/><text x="286" y="67" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#1A0D06">0.983</text><line x1="126" y1="50" x2="126" y2="174" stroke="#E9EEF4" stroke-width="1.5" stroke-dasharray="4 4"/><text x="131" y="45" font-family="JetBrains Mono, monospace" font-size="9" fill="#E9EEF4">random guess 0.299</text><text x="22" y="191" font-family="JetBrains Mono, monospace" font-size="10" fill="#9AA0A6">macro F1 · wine.csv</text>
-            </svg>
-            <a class="badge" href="https://tushargarje750-alt.github.io/scoresheet-ml/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
-            <a class="gh" href="https://github.com/tushargarje750-alt/scoresheet-ml" aria-label="ScoreSheet ML code on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="#gh-mark"/></svg></a>
-          </div>
-          <h3>ScoreSheet ML</h3>
-          <p>Upload a labeled CSV and compare five classifiers by cross-validated macro F1 next to a random-guess baseline, so you can see whether any model learned something useful. It also compares K-Means with hierarchical clustering and writes a short report.</p>
-          <div class="result">Wine: 0.983 macro F1 vs 0.299 for random guessing · a random-numbers control is correctly flagged as no better than guessing · API tests run on every push</div>
-          <ul class="chips"><li>FastAPI</li><li>scikit-learn</li><li>pandas</li><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Recharts</li><li>Groq</li></ul>
-          <div class="btns"><a class="btn sm" href="https://tushargarje750-alt.github.io/scoresheet-ml/" target="_blank" rel="noopener noreferrer">Live demo</a><a class="btn sm" href="https://github.com/tushargarje750-alt/scoresheet-ml" target="_blank" rel="noopener noreferrer">Code</a></div>
-        </article>
 
         <!-- UAV -->
         <article class="card rv" id="p-uav">
@@ -554,80 +551,48 @@ footer{text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--mu
               <g fill="none" stroke="#FF6A2F" stroke-width="2"><rect x="43" y="35" width="46" height="46"/><rect x="78" y="56" width="36" height="36"/><rect x="102" y="102" width="52" height="52"/><rect x="138" y="92" width="40" height="40"/><rect x="244" y="32" width="48" height="48"/><rect x="262" y="126" width="40" height="40"/><rect x="101" y="157" width="30" height="30"/></g>
               <g fill="#FF6A2F"><rect x="43" y="25" width="46" height="10"/><rect x="244" y="22" width="48" height="10"/><rect x="102" y="92" width="52" height="10"/></g>
             </svg>
-            <a class="badge" href="https://tushargarje750-alt.github.io/urban-forest-gis/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+            <a class="badge" href="https://tushargarje750-alt.github.io/urban-forest-gis/" target="_blank" rel="noopener noreferrer">Demo (sample data) ↗</a>
             <a class="gh" href="https://github.com/tushargarje750-alt/urban-forest-gis" aria-label="Urban Forest GIS code on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="#gh-mark"/></svg></a>
           </div>
           <h3>Urban Forest GIS</h3>
           <p>Upload a drone orthophoto and elevation data, and get every tree mapped with its crown outline, height, canopy girth and health, on a WebGIS dashboard. Built for dense city blocks where canopies overlap.</p>
           <div class="result">Detection accuracy ~40% → ~75% in dense scenes (YOLOv8 + region growing) · 2 peer-reviewed papers</div>
           <ul class="chips"><li>YOLOv8</li><li>PyTorch</li><li>OpenCV</li><li>GDAL</li><li>Flask</li><li>PostGIS</li><li>GeoServer</li><li>React</li></ul>
-          <div class="btns"><a class="btn sm" href="https://tushargarje750-alt.github.io/urban-forest-gis/" target="_blank" rel="noopener noreferrer">Live demo</a><a class="btn sm" href="https://github.com/tushargarje750-alt/urban-forest-gis" target="_blank" rel="noopener noreferrer">Code</a><a class="btn sm" href="#research">Papers</a></div>
+          <div class="btns"><a class="btn sm" href="https://tushargarje750-alt.github.io/urban-forest-gis/" target="_blank" rel="noopener noreferrer">Demo (sample data)</a><a class="btn sm" href="https://github.com/tushargarje750-alt/urban-forest-gis" target="_blank" rel="noopener noreferrer">Code</a><a class="btn sm" href="#research">Papers</a></div>
         </article>
 
-        <!-- BTreky -->
-        <article class="card rv" id="p-btreky">
-          <div class="cover">
-            <svg viewBox="0 0 320 200" aria-hidden="true">
-              <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6DDB6"/><stop offset="1" stop-color="#EBA46C"/></linearGradient></defs>
-              <rect width="320" height="200" fill="url(#sky)"/>
-              <circle cx="250" cy="52" r="20" fill="#FFF1DC"/>
-              <path d="M0 150 L70 70 L110 110 L170 40 L240 120 L280 90 L320 130 L320 200 L0 200Z" fill="#56687A"/>
-              <path d="M170 40 L152 62 L162 60 L170 70 L178 58 L188 62Z M70 70 L58 84 L66 82 L74 88 L80 80Z" fill="#F4F4F2"/>
-              <path d="M0 175 L60 128 L120 160 L190 112 L260 158 L320 140 L320 200 L0 200Z" fill="#33414F"/>
-              <path d="M30 196 C 70 170, 110 182, 140 160 S 180 130, 190 112" fill="none" stroke="#FF6A2F" stroke-width="2.5" stroke-dasharray="5 6"/>
-              <path d="M190 112 L190 88" stroke="#1E1E1E" stroke-width="2"/><path d="M190 88 L208 94 L190 100Z" fill="#FF6A2F"/>
-            </svg>
-            <a class="badge" href="https://tushargarje750-alt.github.io/Btreky/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
-            <a class="gh" href="https://github.com/tushargarje750-alt/Btreky" aria-label="BTreky code on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="#gh-mark"/></svg></a>
-          </div>
-          <h3>BTreky</h3>
-          <p>A trek booking platform for India with an AI trek recommender, AI packing lists, and automatic email reminders before each trip.</p>
-          <div class="result">LLaMA 3.1 (Groq) picks and explains the best trek · reminders 2 days and 12 hours before · try it with the built-in demo accounts</div>
-          <ul class="chips"><li>React 19</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Groq</li></ul>
-          <div class="btns"><a class="btn sm" href="https://tushargarje750-alt.github.io/Btreky/" target="_blank" rel="noopener noreferrer">Live demo</a><a class="btn sm" href="https://github.com/tushargarje750-alt/Btreky" target="_blank" rel="noopener noreferrer">Code</a></div>
-        </article>
 
-        <!-- Agri -->
-        <article class="card rv" id="p-agri">
-          <div class="cover">
-            <svg viewBox="0 0 320 200" aria-hidden="true">
-              <rect width="320" height="200" fill="#5F7F33"/>
-              <g stroke="#4D6A27" stroke-width="10"><path d="M-40 200 L80 0"/><path d="M0 200 L120 0"/><path d="M40 200 L160 0"/><path d="M80 200 L200 0"/><path d="M120 200 L240 0"/><path d="M160 200 L280 0"/><path d="M200 200 L320 0"/><path d="M240 200 L360 0"/><path d="M280 200 L400 0"/></g>
-              <path d="M96 150 C 80 90, 130 46, 196 44 C 196 110, 160 152, 96 150Z" fill="#A9D46B" stroke="#E9F5D1" stroke-width="2"/>
-              <path d="M98 148 C 130 116, 160 84, 194 46" stroke="#5F7F33" stroke-width="2" fill="none"/>
-              <circle cx="150" cy="96" r="7" fill="#8A5A22"/><circle cx="132" cy="118" r="5" fill="#8A5A22"/><circle cx="168" cy="78" r="4" fill="#8A5A22"/>
-              <rect x="116" y="68" width="66" height="62" fill="none" stroke="#FF6A2F" stroke-width="2"/>
-              <rect x="210" y="128" width="96" height="56" rx="6" fill="#16200C" opacity=".82"/>
-              <polyline points="218,170 232,160 246,166 260,148 274,152 288,140 298,144" fill="none" stroke="#FF8A57" stroke-width="2"/>
-              <text x="218" y="143" font-family="JetBrains Mono, monospace" font-size="9" fill="#E6EFD6">soil moisture</text>
-            </svg>
-            <a class="gh" href="https://github.com/tushargarje750-alt/Agriculture-AI" aria-label="AgriIrrigation code on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="#gh-mark"/></svg></a>
-          </div>
-          <h3>AgriIrrigation</h3>
-          <p>Connects a low-cost ESP32 field controller to a dashboard: live soil and weather readings, an explainable irrigation recommendation, pump control, a leaf-photo disease check and a farming chatbot that answers in Hinglish.</p>
-          <div class="result">Irrigation advice from soil moisture + Open-Meteo rain forecast and ET₀ · rolling Z-score sensor health checks · 11-class leaf-disease classifier</div>
-          <ul class="chips"><li>ESP32</li><li>React</li><li>TypeScript</li><li>Flask</li><li>Keras</li><li>Firebase</li><li>Gemini</li></ul>
-          <div class="btns"><a class="btn sm" href="https://github.com/tushargarje750-alt/Agriculture-AI" target="_blank" rel="noopener noreferrer">Code</a></div>
-        </article>
 
-        <!-- CineMatch -->
-        <article class="card rv" id="p-cinematch">
-          <div class="cover">
-            <svg viewBox="0 0 320 200" aria-hidden="true">
-              <rect width="320" height="200" fill="#20232B"/>
-              <rect x="0" y="16" width="320" height="19" fill="#0E1014"/><rect x="0" y="165" width="320" height="19" fill="#0E1014"/>
-              <rect x="14" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="14" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="36" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="36" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="58" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="58" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="80" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="80" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="102" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="102" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="124" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="124" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="146" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="146" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="168" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="168" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="190" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="190" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="212" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="212" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="234" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="234" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="256" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="256" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="278" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="278" y="171" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="300" y="22" width="10" height="7" rx="1.5" fill="#15171C"/><rect x="300" y="171" width="10" height="7" rx="1.5" fill="#15171C"/>
-              <rect x="30" y="44" width="84" height="88" rx="4" fill="#7A4BD1" opacity=".9"/><rect x="40" y="56" width="64" height="6" rx="2" fill="#fff" opacity=".85"/><rect x="40" y="68" width="44" height="5" rx="2" fill="#fff" opacity=".55"/><rect x="30" y="142" width="84" height="6" rx="3" fill="#2B2F38"/><rect x="30" y="142" width="62" height="6" rx="3" fill="#FF7D47"/><rect x="118" y="44" width="84" height="88" rx="4" fill="#2E7D6B" opacity=".9"/><rect x="128" y="56" width="64" height="6" rx="2" fill="#fff" opacity=".85"/><rect x="128" y="68" width="44" height="5" rx="2" fill="#fff" opacity=".55"/><rect x="118" y="142" width="84" height="6" rx="3" fill="#2B2F38"/><rect x="118" y="142" width="52" height="6" rx="3" fill="#FF7D47"/><rect x="206" y="44" width="84" height="88" rx="4" fill="#B5541A" opacity=".9"/><rect x="216" y="56" width="64" height="6" rx="2" fill="#fff" opacity=".85"/><rect x="216" y="68" width="44" height="5" rx="2" fill="#fff" opacity=".55"/><rect x="206" y="142" width="84" height="6" rx="3" fill="#2B2F38"/><rect x="206" y="142" width="42" height="6" rx="3" fill="#FF7D47"/>
-              <text x="30" y="160" font-family="JetBrains Mono, monospace" font-size="9" fill="#9AA0A6">cosine similarity</text>
-            </svg>
-            <a class="gh" href="https://github.com/tushargarje750-alt/Movie-Recommender-system" aria-label="CineMatch AI code on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="#gh-mark"/></svg></a>
-          </div>
-          <h3>CineMatch AI</h3>
-          <p>A movie recommender: pick the genres you like, or describe the kind of movie you want in plain English, and get matching titles.</p>
-          <div class="result">Content-based filtering: genre-overlap matching plus TF-IDF vectors of overviews and taglines, ranked by cosine similarity</div>
-          <ul class="chips"><li>Python</li><li>scikit-learn</li><li>pandas</li><li>Streamlit</li></ul>
-          <div class="btns"><a class="btn sm" href="https://github.com/tushargarje750-alt/Movie-Recommender-system" target="_blank" rel="noopener noreferrer">Code</a></div>
-        </article>
+      </div>
+
+      <div class="more">
+        <h3 class="over more-head">More on GitHub</h3>
+        <div class="minis">
+          <article class="mini rv" id="p-scoresheet">
+            <h4>ScoreSheet ML</h4>
+            <p>Upload a labeled CSV and compare five classifiers by macro F1 against a random-guess baseline, plus a clustering comparison and a short report.</p>
+            <ul class="chips"><li>FastAPI</li><li>scikit-learn</li><li>Next.js</li></ul>
+            <div class="links"><a href="https://tushargarje750-alt.github.io/scoresheet-ml/" target="_blank" rel="noopener noreferrer">Demo (saved runs) ↗</a><a href="https://github.com/tushargarje750-alt/scoresheet-ml" target="_blank" rel="noopener noreferrer">Code ↗</a></div>
+          </article>
+          <article class="mini rv" id="p-btreky">
+            <h4>BTreky</h4>
+            <p>Trek booking platform for India with an AI trek recommender, AI packing lists and e-mail reminders before each trip.</p>
+            <ul class="chips"><li>React</li><li>Node.js</li><li>MongoDB</li><li>Groq</li></ul>
+            <div class="links"><a href="https://tushargarje750-alt.github.io/Btreky/" target="_blank" rel="noopener noreferrer">Interactive demo ↗</a><a href="https://github.com/tushargarje750-alt/Btreky" target="_blank" rel="noopener noreferrer">Code ↗</a></div>
+          </article>
+          <article class="mini rv" id="p-agri">
+            <h4>AgriIrrigation</h4>
+            <p>An ESP32 field controller with a dashboard: soil and weather readings, irrigation advice, pump control, a leaf-disease check and a farming chatbot.</p>
+            <ul class="chips"><li>ESP32</li><li>Flask</li><li>Keras</li><li>Gemini</li></ul>
+            <div class="links"><a href="https://github.com/tushargarje750-alt/Agriculture-AI" target="_blank" rel="noopener noreferrer">Code ↗</a></div>
+          </article>
+          <article class="mini rv" id="p-cinematch">
+            <h4>CineMatch AI</h4>
+            <p>A movie recommender: pick genres or describe a movie in plain English, and TF-IDF with cosine similarity ranks the matches.</p>
+            <ul class="chips"><li>Python</li><li>scikit-learn</li><li>Streamlit</li></ul>
+            <div class="links"><a href="https://github.com/tushargarje750-alt/Movie-Recommender-system" target="_blank" rel="noopener noreferrer">Code ↗</a></div>
+          </article>
+        </div>
       </div>
     </div>
   </section>
@@ -678,7 +643,7 @@ footer{text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--mu
   <section id="contact" class="contact">
     <div class="wrap">
       <div class="sec-head slide" style="margin-bottom:0"><span class="over">What's next?</span><h2 class="big" data-split>Get in touch</h2></div>
-      <p class="rv">I'm looking for data engineering, machine learning and software roles: internships for Summer 2027 and full-time positions from May 2027. If you have a role, a question or a project in mind, my inbox is open.</p>
+      <p class="rv">I'm looking for full-time data engineering roles from May 2027, and I'm open to machine learning and computer vision roles too. If you have a role, a question or a project in mind, my inbox is open.</p>
       <div class="btns rv">
         <a class="btn" href="mailto:tgarje@stevens.edu">Say hello</a>
         <a class="btn" href="https://www.linkedin.com/in/tushar-garje-033b88216" target="_blank" rel="noopener noreferrer">LinkedIn</a>
